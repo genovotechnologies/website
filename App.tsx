@@ -1,18 +1,16 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { AnimatePresence } from 'framer-motion';
+import { Navigate, BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
 // Components
+import { labHost } from './site';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import PageTransition from './components/PageTransition';
 
 // Pages
 import Home from './pages/Home';
 import Products from './pages/Products';
 import ProductDetail from './pages/ProductDetail';
 import Research from './pages/Research';
-import RAD from './pages/RAD';
 import Team from './pages/Team';
 import About from './pages/About';
 import Careers from './pages/Careers';
@@ -27,11 +25,13 @@ import ClickUp from './pages/ClickUp';
 
 // Global Scroll Reset on Route Change
 const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+    const target = hash ? document.getElementById(hash.slice(1)) : null;
+    if (target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [pathname, hash]);
 
   return null;
 };
@@ -40,31 +40,30 @@ const App: React.FC = () => {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="flex flex-col min-h-screen bg-[#050505] text-white overflow-x-hidden relative">
-        <div className="ambient-bg-mesh" />
+      <div className="flex flex-col min-h-screen relative">
         <Navbar />
         <main className="flex-grow">
-          <AnimatePresence mode="wait">
-            <Routes>
-              <Route path="/" element={<PageTransition><Home /></PageTransition>} />
-              <Route path="/products" element={<PageTransition><Products /></PageTransition>} />
-              <Route path="/products/:id" element={<PageTransition><ProductDetail /></PageTransition>} />
-              <Route path="/research" element={<PageTransition><Research /></PageTransition>} />
-              <Route path="/rad" element={<PageTransition><RAD /></PageTransition>} />
-              <Route path="/team" element={<PageTransition><Team /></PageTransition>} />
-              <Route path="/about" element={<PageTransition><About /></PageTransition>} />
-              <Route path="/careers" element={<PageTransition><Careers /></PageTransition>} />
-              <Route path="/careers/:id" element={<PageTransition><JobDetail /></PageTransition>} />
-              <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
-              <Route path="/privacy" element={<PageTransition><PrivacyPolicy /></PageTransition>} />
-              <Route path="/terms" element={<PageTransition><Terms /></PageTransition>} />
-              <Route path="/blog" element={<PageTransition><Blog /></PageTransition>} />
-              <Route path="/blog/:id" element={<PageTransition><ArticleDetail /></PageTransition>} />
-              <Route path="/clickup" element={<PageTransition><ClickUp /></PageTransition>} />
-              {/* Catch-all for 404 */}
-              <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />
-            </Routes>
-          </AnimatePresence>
+          <Routes>
+            <Route path="/" element={labHost ? <Research /> : <Home />} />
+            <Route path="/products" element={<Products />} />
+            <Route path="/products/:id" element={<ProductDetail />} />
+            <Route path="/research" element={<Research />} />
+            <Route path="/rad" element={<Research />} />
+            <Route path="/team" element={<Team />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/careers" element={<Careers />} />
+            <Route path="/careers/ml-ops-architect" element={<Navigate replace to="/careers" />} />
+            <Route path="/careers/senior-systems-engineer" element={<Navigate replace to="/careers" />} />
+            <Route path="/careers/:id" element={<JobDetail />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/privacy" element={<PrivacyPolicy />} />
+            <Route path="/terms" element={<Terms />} />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:id" element={<ArticleDetail />} />
+            <Route path="/clickup" element={<ClickUp />} />
+            {/* Catch-all for 404 */}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
         </main>
         <Footer />
       </div>

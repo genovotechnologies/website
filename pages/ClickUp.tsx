@@ -2,12 +2,10 @@ import React, { useEffect, useState, useRef } from 'react';
 import { 
   Maximize2, 
   ExternalLink, 
-  Sparkles, 
   CheckCircle2, 
   FolderKanban, 
   GitPullRequest, 
   Layers, 
-  Clock, 
   ArrowRight,
   ShieldCheck,
   Cpu,
@@ -46,16 +44,12 @@ const ClickUp: React.FC = () => {
   const deckUrl = `${import.meta.env.BASE_URL || '/'}clickup.html`;
 
   return (
-    <div className="bg-[#050505] text-white min-h-screen pt-32 md:pt-40 pb-24">
+    <div className="bg-[#050505] text-white min-h-screen pt-10 md:pt-16 pb-24">
       {/* Header Banner */}
       <div className="max-w-[1280px] mx-auto px-6 mb-10">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#ff5722]/10 border border-[#ff5722]/30 text-[#ff5722] text-xs font-semibold uppercase tracking-widest">
-            <Sparkles size={14} />
-            <span>Workspace Operations</span>
-          </div>
-
-          <div className="flex items-center gap-3">
+          <h1 className="text-3xl font-semibold tracking-tight">ClickUp onboarding</h1>
+          <div className="flex flex-wrap items-center gap-3">
             <button
               onClick={() => setActiveTab('deck')}
               className={`px-4 py-2 rounded-full text-xs font-semibold transition-all ${
@@ -87,12 +81,6 @@ const ClickUp: React.FC = () => {
           </div>
         </div>
 
-        <h1 className="font-heading text-4xl md:text-7xl font-bold tracking-tight text-white mb-4 uppercase">
-          ClickUp <span className="text-[#ff5722]">Enablement</span>
-        </h1>
-        <p className="text-lg md:text-xl text-white/70 font-body max-w-3xl leading-relaxed">
-          The single source of truth for engineering velocity, sprint alignment, and cross-discipline visibility across Synthos, SCOS, Asphallea, and R&amp;D Labs.
-        </p>
       </div>
 
       {/* Main Content Area */}
@@ -105,12 +93,11 @@ const ClickUp: React.FC = () => {
               <div className="flex items-center justify-between px-5 py-3.5 bg-white/[0.03] border-b border-white/10 text-xs text-white/60">
                 <div className="flex items-center gap-2 font-mono">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#ff5722] animate-pulse" />
-                  <span className="text-white font-medium">GENOVO CLICKUP ONBOARDING DECK</span>
-                  <span className="hidden sm:inline text-white/40">// Use Arrow keys, swipe, or click to navigate</span>
+                  <span className="hidden sm:inline text-white/40">Use arrow keys, swipe, or click to navigate</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <button
-                    onClick={handleToggleFullscreen}
+                    aria-label="Fullscreen" onClick={handleToggleFullscreen}
                     className="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium transition-colors"
                   >
                     <Maximize2 size={13} />
@@ -133,10 +120,6 @@ const ClickUp: React.FC = () => {
 
             {/* Quick Navigation Hint */}
             <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-2xl bg-white/[0.02] border border-white/5 text-sm text-white/60 font-body">
-              <div className="flex items-center gap-2">
-                <Clock size={16} className="text-[#ff5722]" />
-                <span>Need a quick breakdown? Switch to the <strong>Engineering Reference</strong> tab above.</span>
-              </div>
               <button
                 onClick={() => setActiveTab('guide')}
                 className="text-[#ff5722] hover:underline font-semibold text-xs uppercase tracking-wider flex items-center gap-1"
@@ -221,7 +204,6 @@ const ClickUp: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-heading text-xl font-bold text-white">Task Blueprint &amp; Naming</h3>
-                    <p className="text-xs text-white/50">Standards for clear, searchable tasks</p>
                   </div>
                 </div>
 
@@ -260,7 +242,6 @@ const ClickUp: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-heading text-xl font-bold text-white">GitHub PR &amp; Commit Linking</h3>
-                    <p className="text-xs text-white/50">Automatic trace from code commit to roadmap</p>
                   </div>
                 </div>
 
@@ -291,10 +272,6 @@ const ClickUp: React.FC = () => {
 
             {/* Back to Interactive Deck CTA */}
             <div className="liquid-glass rounded-3xl p-8 border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
-              <div>
-                <h3 className="font-heading text-2xl font-bold text-white mb-2">Ready to view the slide presentation?</h3>
-                <p className="text-white/70 text-sm">Review the high-level onboarding deck with keyboard navigation and interactive steps.</p>
-              </div>
               <button
                 onClick={() => setActiveTab('deck')}
                 className="px-8 py-3.5 rounded-full bg-[#ff5722] text-white text-sm font-semibold hover:bg-[#ff5722]/90 transition-all flex-shrink-0 shadow-lg shadow-[#ff5722]/20"

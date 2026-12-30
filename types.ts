@@ -1,53 +1,22 @@
+import type { LucideIcon } from 'lucide-react';
+
 export interface Product {
   id: string;
   name: string;
   category: string;
+  icon: LucideIcon;
   description: string;
+  longDescription: string;
   features: string[];
-  color: string;
-  textColor?: string;
-  longDescription?: string;
-  specs?: { label: string; value: string }[];
   githubUrl?: string;
   liveUrl?: string;
-  architectureType?: string;
 }
 
 export interface TeamMember {
   name: string;
   role: string;
-  bio: string;
-  expertise: string[];
+  bio?: string;
   linkedin?: string;
-  twitter?: string;
-}
-
-export interface ResearchPaper {
-  title: string;
-  description: string;
-  metric: string;
-  url?: string;
-  date?: string;
-  author?: string;
-}
-
-export interface NavItem {
-  label: string;
-  path: string;
-}
-
-export interface Article {
-  id: string;
-  title: string;
-  excerpt: string;
-  content: string;
-  date: string;
-  author: string;
-  category: string;
-  icon: React.ComponentType<{ size?: number; className?: string }>;
-  color: string;
-  textColor: string;
-  readTime: string;
 }
 
 export interface JobListing {
@@ -59,5 +28,4 @@ export interface JobListing {
   tags: string[];
   description: string;
   requirements: string[];
-  tagColor: string;
 }

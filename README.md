@@ -1,44 +1,22 @@
 # Genovo Technologies
 
-Engineering foundational software rails for the future of computation.
-
-## Overview
-
-Genovo Technologies is a systems-first technology platform building high-precision software infrastructure, deterministic operating systems, execution security guardrails, and compiler toolchains.
-
-### Core Platforms & Infrastructure
-
-- **Synthos**: Entropic dataset validation engine designed to detect statistical drift and eliminate structural pipeline collapse.
-- **SCOS**: System Control Operating System: a bare-metal microkernel hypervisor built for city-scale autonomy, robotics, and industrial execution.
-- **Asphallea** ([asphallea.vercel.app](https://asphallea.vercel.app) | [GitHub Repository](https://github.com/Asphallea/Asphallea)): Zero-trust security execution utility enforcing capability boundaries, syscall containment, and runtime tool guardrails.
-- **TocinLang**: High-performance systems programming language with a custom lexer/parser targeting LLVM IR.
-- **EPOCH VCS**: Distributed version control system built with C++ and Rust leveraging Merkle DAGs for petabyte-scale repositories.
-- **TosinOS**: 32-bit protected-mode monolithic operating system kernel written in x86 Assembly and C.
-
----
-
-## Tech Stack & Architecture
-
-- **Frontend Framework**: React 19 + TypeScript + Vite
-- **Styling**: Tailwind CSS + Custom Liquid Glass Design System
-- **Animation**: Framer Motion
-- **Icons**: Lucide React
-
----
+Genovo’s company site features Asphallea, Genovo Research and a proposed COBOL-to-Go migration project. Synthos remains in the product directory.
 
 ## Development
 
-```bash
-# Install dependencies
-npm install
+Use Node 22 with npm. Run `npm ci` followed by `npm run dev`. The site uses React, TypeScript, Vite and Tailwind CSS. Inter and the site artwork are served locally.
 
-# Run dev server
-npm run dev
+Run `npm run typecheck` and `npm run build` before deployment. Use `npm run preview` to review the built site. Hosting requires a fallback to index.html for React Router paths.
 
-# Build production distribution
-npm run build
-```
+## Content
 
----
+Edit portfolio entries, founders, engineering notes and vacancies in constants.ts. Department descriptions live in pages/Team.tsx. The homepage examples use local illustrative data. Update public/sitemap.xml when adding routes.
 
-© Genovo Technologies. All rights reserved.
+Contact and job forms use Web3Forms. To set the receiving inbox, configure VITE_WEB3FORMS_ACCESS_KEY as described in .env.example.
+
+
+## Research lab
+
+The main site links to `/research`. Study descriptions live in `pages/Research.tsx` and the original illustrations in `components/ResearchArt.tsx`. The `/rad#research` link is retained for older bookmarks.
+
+The same build renders the lab at the root of `research.genovotech.com` when the hostname is assigned to this project. Company links on that hostname point to `www.genovotech.com`. Before enabling the subdomain, confirm the production Vercel project, assign the hostname there, and configure its project-specific DNS record in Cloudflare. Keep the main site links on `/research` until the subdomain is verified.

@@ -54,33 +54,20 @@ const JobDetail: React.FC = () => {
   }
 
   return (
-    <div className="bg-[#050505] text-white min-h-screen pt-36 md:pt-44 pb-24">
-      <div className="max-w-4xl mx-auto px-6 mb-12">
+    <div className="bg-white text-zinc-900 min-h-screen pt-14 md:pt-20 pb-24">
+      <div className="max-w-6xl mx-auto px-6 mb-12">
         <div className="mb-8">
           <Link
             to="/careers"
-            className="inline-flex items-center text-xs font-semibold uppercase tracking-widest text-white/60 hover:text-white transition-colors"
+            className="inline-flex items-center text-xs font-semibold uppercase tracking-widest text-zinc-600 hover:text-blue-700 transition-colors"
           >
             <ArrowLeft size={16} className="mr-2" /> Back to Careers
           </Link>
         </div>
 
-        <div className="flex flex-wrap gap-2 mb-6">
-          {job.tags.map((tag, idx) => (
-            <span
-              key={idx}
-              className="text-[10px] font-semibold bg-white/10 text-white/80 px-3 py-1 rounded-full uppercase tracking-wider border border-white/10"
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
+        <h1 className="text-4xl md:text-6xl font-semibold tracking-tight mb-6 text-zinc-900">{job.title}</h1>
 
-        <h1 className="font-heading text-4xl md:text-6xl font-bold tracking-tight mb-6 text-white">
-          {job.title}
-        </h1>
-
-        <div className="flex flex-wrap items-center gap-6 text-xs text-white/60">
+        <div className="flex flex-wrap items-center gap-6 text-xs text-zinc-600">
           <span className="flex items-center gap-2">
             <Briefcase size={14} />
             {job.department}
@@ -96,21 +83,20 @@ const JobDetail: React.FC = () => {
         </div>
       </div>
 
-      <div className="max-w-4xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Details */}
-          <div className="lg:col-span-2 space-y-8">
-            <div className="liquid-glass rounded-[2rem] p-8 border border-white/10">
-              <h2 className="font-heading text-2xl font-bold text-white mb-4">About the Role</h2>
-              <p className="text-white/70 font-body text-base leading-relaxed">{job.description}</p>
+          <div className="space-y-8">
+            <div className="rounded-3xl bg-zinc-50 p-6">
+              <p className="text-zinc-600 font-body text-base leading-relaxed">{job.description}</p>
             </div>
 
-            <div className="liquid-glass rounded-[2rem] p-8 border border-white/10">
-              <h2 className="font-heading text-2xl font-bold text-white mb-6">Requirements</h2>
+            <div className="rounded-3xl bg-zinc-50 p-6">
+              <h2 className="text-2xl font-bold text-zinc-900 mb-6">Requirements</h2>
               <ul className="space-y-4">
                 {job.requirements.map((req, idx) => (
-                  <li key={idx} className="flex items-start gap-3 text-white/80 text-sm">
-                    <div className="w-5 h-5 rounded-full bg-[#7342E2]/20 text-[#7342E2] flex items-center justify-center shrink-0 mt-0.5 border border-[#7342E2]/30">
+                  <li key={idx} className="flex items-start gap-3 text-zinc-600 text-sm">
+                    <div className="w-5 h-5 rounded-full bg-[#00C853]/20 text-blue-700 flex items-center justify-center shrink-0 mt-0.5 border border-[#00C853]/30">
                       <Check size={12} />
                     </div>
                     <span>{req}</span>
@@ -119,20 +105,20 @@ const JobDetail: React.FC = () => {
               </ul>
             </div>
 
-            <div className="liquid-glass rounded-[2rem] p-8 border border-white/10">
-              <h3 className="font-heading text-xl font-bold text-white mb-4">What We Offer</h3>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-white/70">
+            <div className="rounded-3xl bg-zinc-50 p-6">
+              <h2 className="text-xl font-semibold text-zinc-900 mb-4">What We Offer</h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-zinc-600">
                 <li className="flex items-center gap-2">
-                  <Check size={14} className="text-emerald-400" /> Competitive compensation
+                  <Check size={14} className="text-emerald-700" /> Competitive compensation
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check size={14} className="text-emerald-400" /> Fully remote work
+                  <Check size={14} className="text-emerald-700" /> Fully remote work
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check size={14} className="text-emerald-400" /> Flexible hours
+                  <Check size={14} className="text-emerald-700" /> Flexible hours
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check size={14} className="text-emerald-400" /> Learning budget
+                  <Check size={14} className="text-emerald-700" /> Learning budget
                 </li>
               </ul>
             </div>
@@ -140,84 +126,108 @@ const JobDetail: React.FC = () => {
 
           {/* Form */}
           <div className="lg:col-span-1">
-            <div className="liquid-glass rounded-[2rem] p-8 border border-white/10 sticky top-28">
+            <div className="rounded-3xl bg-zinc-50 p-6 sticky top-28">
               {formSubmitted ? (
                 <div className="text-center py-6">
-                  <div className="w-12 h-12 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto mb-4 border border-emerald-500/30">
+                  <div className="w-12 h-12 bg-emerald-500/20 text-emerald-700 rounded-full flex items-center justify-center mx-auto mb-4 border border-emerald-500/30">
                     <Check size={24} />
                   </div>
-                  <h3 className="font-heading text-xl font-bold text-white mb-2">Application Sent!</h3>
-                  <p className="text-white/60 text-xs mb-6 font-body">
+                  <h2 className="text-xl font-semibold text-zinc-900 mb-2">Application Sent!</h2>
+                  <p className="text-zinc-600 text-xs mb-6 font-body">
                     Thank you for your interest. We'll review your application and get back to you soon.
                   </p>
-                  <Link to="/careers" className="text-[#7342E2] font-semibold text-xs hover:underline">
+                  <Link to="/careers" className="text-blue-700 font-semibold text-xs hover:underline">
                     View More Openings
                   </Link>
                 </div>
               ) : (
                 <>
-                  <h3 className="font-heading text-xl font-bold text-white mb-6">Apply Now</h3>
+                  <h2 className="text-xl font-semibold text-zinc-900 mb-6">Apply Now</h2>
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
-                      <label className="block text-[10px] font-bold text-white/50 uppercase tracking-wider mb-1.5">
+                      <label
+                        htmlFor="name"
+                        className="block text-xs font-bold text-zinc-600 uppercase tracking-wider mb-1.5"
+                      >
                         Full Name *
                       </label>
                       <input
                         type="text"
                         required
+                        id="name"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full bg-white/5 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-white/30 focus:outline-none focus:border-[#7342E2]"
+                        className="w-full bg-white border border-zinc-300 rounded-xl px-3.5 py-2.5 text-base text-zinc-900 placeholder-zinc-500 focus:border-blue-600"
                         placeholder="Your name"
                       />
                     </div>
                     <div>
-                      <label className="block text-[10px] font-bold text-white/50 uppercase tracking-wider mb-1.5">
+                      <label
+                        htmlFor="email"
+                        className="block text-xs font-bold text-zinc-600 uppercase tracking-wider mb-1.5"
+                      >
                         Email *
                       </label>
                       <input
                         type="email"
                         required
+                        id="email"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full bg-white/5 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-white/30 focus:outline-none focus:border-[#7342E2]"
+                        className="w-full bg-white border border-zinc-300 rounded-xl px-3.5 py-2.5 text-base text-zinc-900 placeholder-zinc-500 focus:border-blue-600"
                         placeholder="you@email.com"
                       />
                     </div>
                     <div>
-                      <label className="block text-[10px] font-bold text-white/50 uppercase tracking-wider mb-1.5">
+                      <label
+                        htmlFor="linkedin"
+                        className="block text-xs font-bold text-zinc-600 uppercase tracking-wider mb-1.5"
+                      >
                         LinkedIn / Portfolio
                       </label>
                       <input
                         type="url"
+                        id="linkedin"
                         value={formData.linkedin}
                         onChange={(e) => setFormData({ ...formData, linkedin: e.target.value })}
-                        className="w-full bg-white/5 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-white/30 focus:outline-none focus:border-[#7342E2]"
-                        placeholder="github.com/... or linkedin.com/in/..."
+                        className="w-full bg-white border border-zinc-300 rounded-xl px-3.5 py-2.5 text-base text-zinc-900 placeholder-zinc-500 focus:border-blue-600"
+                        placeholder="https://example.com/portfolio"
                       />
                     </div>
                     <div>
-                      <label className="block text-[10px] font-bold text-white/50 uppercase tracking-wider mb-1.5">
+                      <label
+                        htmlFor="message"
+                        className="block text-xs font-bold text-zinc-600 uppercase tracking-wider mb-1.5"
+                      >
                         Why Genovo? *
                       </label>
                       <textarea
                         required
                         rows={3}
+                        id="message"
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                        className="w-full bg-white/5 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-white/30 focus:outline-none focus:border-[#7342E2] resize-none"
+                        className="w-full bg-white border border-zinc-300 rounded-xl px-3.5 py-2.5 text-base text-zinc-900 placeholder-zinc-500 focus:border-blue-600 resize-none"
                         placeholder="Tell us about your background..."
                       />
                     </div>
                     {submitError && (
-                      <p role="alert" className="text-xs text-red-400">{FORM_ERROR_MESSAGE}</p>
+                      <p role="alert" className="text-xs text-red-700">
+                        {FORM_ERROR_MESSAGE}
+                      </p>
                     )}
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full bg-white text-black font-semibold py-3 rounded-xl hover:bg-white/90 transition-colors text-xs flex items-center justify-center gap-2 shadow-lg disabled:opacity-50"
+                      className="btn primary w-full disabled:opacity-50"
                     >
-                      {isSubmitting ? 'Submitting...' : <>Submit Application <Send size={14} /></>}
+                      {isSubmitting ? (
+                        'Submitting...'
+                      ) : (
+                        <>
+                          Submit Application <Send size={14} />
+                        </>
+                      )}
                     </button>
                   </form>
                 </>

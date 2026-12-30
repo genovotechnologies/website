@@ -1,24 +1,18 @@
 # Genovo Technologies
 
-> Systems-first technology platform building high-precision software infrastructure, deterministic operating systems, execution security guardrails, and compiler toolchains.
+Genovo Technologies builds Asphallea, an open-source runtime for AI agent security.
 
-## Core Platforms & Live Products
+## Products
 
-- [Synthos Platform](https://www.genovotech.com/products/synthos): Entropic dataset validation engine eliminating structural pipeline drift across deep computation architectures.
-- [SCOS](https://www.genovotech.com/products/scos): System Control Operating System: a bare-metal microkernel hypervisor built for city-scale autonomy, robotics, and sub-millisecond interrupts.
-- [Asphallea Security Engine](https://asphallea.vercel.app): Zero-trust security utility enforcing capability boundaries, syscall containment, and runtime tool guardrails. (Live: https://asphallea.vercel.app | Repository: https://github.com/Asphallea/Asphallea)
+- [Asphallea](https://www.asphallea.tech/) is an open-source runtime for controlling AI agent tool use.
+- [COBOL to Go](https://www.genovotech.com/products/cobol-to-go) is a proposed software migration project.
+- [Synthos](https://www.genovotech.com/products/synthos) helps teams check training data before a model run.
 
-## Research & Engineering Assets
+## Engineering and research
 
-- [COBOL-to-Go Migration Tool](https://www.genovotech.com/research): Modernization utility designed to parse and translate enterprise COBOL infrastructure directly into Go.
-- [SRE Agent](https://www.genovotech.com/research): Automated site reliability engineering tool for telemetry anomaly detection and self-healing infrastructure.
-- [TocinLang](https://www.genovotech.com/research): High-performance systems programming language featuring a custom lexer/parser targeting LLVM IR.
-- [EPOCH VCS](https://www.genovotech.com/research): Distributed version control system built with C++ and Rust leveraging Merkle DAGs.
-- [TosinOS](https://www.genovotech.com/research): 32-bit protected-mode monolithic operating system kernel written in x86 Assembly and C.
-
-## Repositories & Contact
-
-- Asphallea GitHub Repository: [https://github.com/Asphallea/Asphallea](https://github.com/Asphallea/Asphallea)
-- Genovo GitHub Organization: [https://github.com/genovotechnologies](https://github.com/genovotechnologies)
-- Contact Email: info@genovotech.com
-- Official Website: [https://www.genovotech.com/](https://www.genovotech.com/)
+- [Research](https://www.genovotech.com/research) covers computing, chemistry and materials engineering, and computational cognitive neuroscience.
+- [Systems projects](https://www.genovotech.com/products) include SCOS, TocinLang, EPOCH VCS, and TosinOS.
+- [GitHub](https://github.com/genovotechnologies)
+- [Company](https://www.genovotech.com/about)
+- [Team](https://www.genovotech.com/team)
+- [Contact](https://www.genovotech.com/contact)

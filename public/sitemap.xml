@@ -1,67 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-  <url>
-    <loc>https://www.genovotech.com/</loc>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/products</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/products/synthos</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/products/scos</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/products/asphallea</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/research</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/careers</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.genovotech.com/blog</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.genovotech.com/</loc></url>
+  <url><loc>https://www.genovotech.com/products</loc></url>
+  <url><loc>https://www.genovotech.com/research</loc></url>
+  <url><loc>https://www.genovotech.com/about</loc></url>
+  <url><loc>https://www.genovotech.com/team</loc></url>
+  <url><loc>https://www.genovotech.com/careers</loc></url>
+  <url><loc>https://www.genovotech.com/contact</loc></url>
+  <url><loc>https://www.genovotech.com/blog</loc></url>
+  <url><loc>https://www.genovotech.com/privacy</loc></url>
+  <url><loc>https://www.genovotech.com/terms</loc></url>
+  <url><loc>https://www.genovotech.com/products/asphallea</loc></url>
+  <url><loc>https://www.genovotech.com/products/cobol-to-go</loc></url>
+  <url><loc>https://www.genovotech.com/products/synthos</loc></url>
+  <url><loc>https://www.genovotech.com/products/scos</loc></url>
+  <url><loc>https://www.genovotech.com/products/tocinlang</loc></url>
+  <url><loc>https://www.genovotech.com/products/epoch</loc></url>
+  <url><loc>https://www.genovotech.com/products/tosinos</loc></url>
+  <url><loc>https://www.genovotech.com/blog/architecture-selector</loc></url>
+  <url><loc>https://www.genovotech.com/blog/decentralized-systems</loc></url>
+  <url><loc>https://www.genovotech.com/blog/network-operations</loc></url>
+  <url><loc>https://www.genovotech.com/blog/sustainable-solutions</loc></url>
+  <url><loc>https://www.genovotech.com/blog/foundation-reference</loc></url>
+  <url><loc>https://www.genovotech.com/blog/economic-engine</loc></url>
+  <url><loc>https://www.genovotech.com/careers/security-engineer</loc></url>
 </urlset>
