@@ -8,9 +8,9 @@ export const PRODUCTS: Product[] = [
     category: 'AI agent security',
     icon: ShieldCheck,
     description:
-      'An open-source runtime that controls which tools AI agents can use and what they can access.',
+      'Asphallea develops an open-source runtime that controls which tools AI agents can use.',
     longDescription:
-      'An agent may need to read a repository to answer a question. Should it also be able to write files or run a command? Asphallea checks each integrated tool call against a policy and records the decision for review.',
+      'Asphallea is a security company focused on AI agents. Its open-source runtime checks each tool call against a policy, so an agent can read a file without permission to edit it.',
     features: [
       'Set permissions for files, commands, and network access.',
       'Connect agents through the Python SDK, MCP, or LangChain.',

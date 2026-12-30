@@ -30,7 +30,7 @@ export default function Team() {
       <dl className="people">
         <div>
           <dt>Engineering and security</dt>
-          <dd>Our engineers build Asphallea and the tools developers use to manage agent permissions.</dd>
+          <dd>Our engineers build compilers, operating systems and AI infrastructure, and secure the systems we run.</dd>
         </div>
         <div>
           <dt>Research</dt>
@@ -42,8 +42,8 @@ export default function Team() {
         <div>
           <dt>Product, design and communications</dt>
           <dd>
-            Our designers and product team work with developers to improve Asphallea. Our communications team
-            shares their work with the developer community.
+            Our product team and designers work with developers to improve our tools. Our communications
+            team shares engineering notes and research updates.
           </dd>
         </div>
       </dl>

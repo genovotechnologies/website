@@ -1,10 +1,13 @@
 # Genovo Technologies
 
-Genovo Technologies builds Asphallea, an open-source runtime for AI agent security.
+Genovo Technologies builds systems software and AI infrastructure. Its research lab studies computing, materials and human cognition.
 
-## Products
+## Featured company
 
-- [Asphallea](https://www.asphallea.tech/) is an open-source runtime for controlling AI agent tool use.
+- [Asphallea](https://www.asphallea.tech/) is a security company that develops an open-source runtime for AI agents.
+
+## Products and projects
+
 - [COBOL to Go](https://www.genovotech.com/products/cobol-to-go) is a proposed software migration project.
 - [Synthos](https://www.genovotech.com/products/synthos) helps teams check training data before a model run.
 

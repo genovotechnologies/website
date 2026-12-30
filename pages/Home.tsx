@@ -7,8 +7,8 @@ import { AgentExample, MigrationExample } from '../components/Examples';
 
 export default function Home() {
   usePage(
-    'AI agent security and research',
-    'Genovo builds Asphallea, an open-source security runtime for AI agents, and conducts research across computing, materials and cognitive neuroscience.',
+    'Systems engineering and applied research',
+    'Genovo Technologies builds systems software and AI infrastructure. Our lab studies computing, materials and human cognition.',
   );
   return (
     <>
@@ -23,11 +23,11 @@ export default function Home() {
           fetchPriority="high"
         />
         <div className="hero-copy">
-          <h1>Security for AI agents.</h1>
-          <p>Asphallea lets you decide which tools an agent can use.</p>
+          <h1>Genovo Technologies</h1>
+          <p>Systems engineering and applied research.</p>
           <div className="actions">
-            <Link className="btn primary" to="/products/asphallea">
-              Explore Asphallea
+            <Link className="btn primary" to="/products">
+              Explore projects
             </Link>
             <Link className="inline-link" to="/research">
               Our research <ChevronRight size={18} />

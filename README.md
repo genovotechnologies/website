@@ -1,6 +1,6 @@
 # Genovo Technologies
 
-Genovo’s company site features Asphallea, Genovo Research and a proposed COBOL-to-Go migration project. Synthos remains in the product directory.
+Genovo’s company site covers systems engineering, AI infrastructure and applied research. The project directory also features Asphallea, a separate company focused on AI agent security.
 
 ## Development
 
